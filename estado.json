@@ -7,12 +7,12 @@
     },
     "supersalud": {
         "EPS": {
-            "id": "0ea48cd7cef64d75acbaedbdc8539785",
-            "hash": "ae48c4fcbb13361192d28960ba8e63434bc3316c3c0c03f3076405f311b8e6c1",
-            "periodo": "2026-06",
-            "created": 1786461899248,
-            "modified": 1786462319255,
-            "titulo": "Catálogo de información financiera EPS del régimen contributivo y subsidiado junio 2026"
+            "id": "02e18bc812514904a1f409a1ee64008b",
+            "hash": "613231c56adf3bc8a66ec0570a0e8b4011a6d9f228ab80a54f5fa4a76b038df1",
+            "periodo": "2026-09",
+            "created": 1795552950979,
+            "modified": 1795554536441,
+            "titulo": "Catálogo de información financiera EPS del régimen contributivo y subsidiado septiembre 2026"
         },
         "IPS": {
             "id": "b39b5fad9b0b403db08be6392262aa15",
