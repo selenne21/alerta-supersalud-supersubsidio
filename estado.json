@@ -7,27 +7,27 @@
     },
     "supersalud": {
         "EPS": {
-            "id": "b577de847bf64a01a39e66690a1825c0",
-            "hash": "f79730acb74833b4042343cd135aa25d1274e19841a52e15c7ae5868b07b1755",
-            "periodo": "2026-10",
-            "created": 1796849745084,
-            "modified": 1796850262797,
-            "titulo": "Catálogo de información financiera EPS del régimen contributivo y subsidiado octubre 2026"
+            "id": "52eecc296af3458394d6397bce80fd5a",
+            "hash": "613231c56adf3bc8a66ec0570a0e8b4011a6d9f228ab80a54f5fa4a76b038df1",
+            "periodo": "2026-09",
+            "created": 1796335157423,
+            "modified": 1797372556426,
+            "titulo": "Catálogo de información financiera EPS del régimen contributivo y subsidiado septiembre 2026"
         },
         "IPS": {
             "id": "187af5b901d64f6cbc1299ddba92117f",
             "hash": "8ce0777d441c0bb691a3d6493c4c7f924ecd92ee41ea21c1853b0921ce51a656",
             "periodo": "2026-06",
             "created": 1796331761813,
-            "modified": 1796331762861,
+            "modified": 1797372504336,
             "titulo": "Catálogo de información financiera de las Instituciones Prestadoras de Servicios de Salud (IPS) Privadas - Primer Semestre 2026"
         },
         "EMP": {
-            "id": "49608edd41d9433ca5516553567b3a7b",
+            "id": "c28c3ea89cde4a31b870410eae2ec568",
             "hash": "77424c7d1426ca0d1b5f570d061564191f1eeeb48eee73db086adc3b95135d41",
             "periodo": "2026-09",
-            "created": 1795794311237,
-            "modified": 1795794938769,
+            "created": 1796335153904,
+            "modified": 1797372557006,
             "titulo": "Catálogo de información financiera de Entidades de Medicina Prepagada (EMP) y Servicios de Ambulancia Prepagada (SAP), Tercer Trimestre 2026"
         }
     }
