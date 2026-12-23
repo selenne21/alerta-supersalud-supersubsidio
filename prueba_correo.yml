@@ -1,0 +1,53 @@
+name: Prueba de correo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Enviar correo de prueba
+        env:
+          SMTP_SERVIDOR: ${{ secrets.SMTP_SERVIDOR }}
+          SMTP_PUERTO: ${{ secrets.SMTP_PUERTO }}
+          CORREO_USUARIO: ${{ secrets.CORREO_USUARIO }}
+          CORREO_CONTRASENA: ${{ secrets.CORREO_CONTRASENA }}
+          CORREO_DESTINATARIO: ${{ secrets.CORREO_DESTINATARIO }}
+        run: |
+          python - <<'PY'
+          from correo import obtener_configuracion_correo
+          from correo import obtener_destinatarios
+          from correo import enviar_mensaje
+          from email.message import EmailMessage
+
+          config = obtener_configuracion_correo()
+
+          mensaje = EmailMessage()
+          mensaje["From"] = config["usuario"]
+          mensaje["To"] = ", ".join(
+              obtener_destinatarios(config["destinatario"])
+          )
+          mensaje["Subject"] = "PRUEBA - Automatizacion CAFAM"
+          mensaje.set_content(
+              "Hola,\n\n"
+              "Este es un correo de prueba del monitor "
+              "automatico de Supersubsidio y Supersalud.\n\n"
+              "No corresponde a una nueva publicacion."
+          )
+
+          enviar_mensaje(mensaje, config)
+          print("Correo de prueba enviado.")
+          PY
